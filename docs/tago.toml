@@ -1,0 +1,10 @@
+title       = "ks"
+baseURL     = "https://kuaishou-cli.tamnd.com/"
+description = "Read public Kuaishou (快手) short-video data"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/kuaishou-cli"
